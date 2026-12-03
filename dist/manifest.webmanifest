@@ -1,0 +1,9 @@
+{
+  "name": "eVijay Ads Partner",
+  "short_name": "eVijay Partner",
+  "start_url": "/partner",
+  "display": "standalone",
+  "background_color": "#12243A",
+  "theme_color": "#16B8A6"
+}
+
